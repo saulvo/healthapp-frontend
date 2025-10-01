@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .container {
+    width: 960px;
+  }
+
+  .dropdown-menu {
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+  }
+
+  .bg-gradient-btn {
+    background: linear-gradient(32.95deg, #FFCC21 8.75%, #FF963C 86.64%);
+  }
+
+  .grid-group-filter {
+    --cols: 2;
+    grid-template-columns: repeat(var(--cols), minmax(7.25rem, 0));
+  }
+
+  @media (min-width: 640px) {
+    .grid-group-filter {
+      --cols: 4;
+    }
+  }
+
+  .scrollbar-y-sm::-webkit-scrollbar {
+    border-radius: 3px;
+    width: 6px;
+  }
+
+  .scrollbar::-webkit-scrollbar-track {
+    background: #777;
+    border-radius: 3px;
+  }
+
+  .scrollbar::-webkit-scrollbar-thumb {
+    background: #FFCC21;
+    border-radius: 3px;
+  }
+}
